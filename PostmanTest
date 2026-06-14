@@ -1,0 +1,6 @@
+Bucket = ["apple", "mango", "orange"]
+
+Bucket[1],Bucket[2] = Bucket[2],Bucket[1]
+print(Bucket)
+
+
