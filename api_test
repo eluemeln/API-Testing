@@ -1,0 +1,21 @@
+import requests
+
+response = requests.get("http://api.open-notify.org/astros") 
+
+
+ 
+if response.status_code==200:
+
+    data = response.json()
+    a = data['people']
+    for  b in a:
+        print("craft:"+b['craft']+","+ "name: "+b['name'])
+    
+print("message: "+data['message'])   
+
+
+
+
+    
+
+    
